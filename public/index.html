@@ -2,7 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
+    <link rel="icon" href="%PUBLIC_URL%/logo.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#000000" />
     <meta
@@ -24,10 +24,28 @@
       work correctly both with client-side routing and a non-root public URL.
       Learn how to configure a non-root public URL by running `npm run build`.
     -->
-    <title>React App</title>
+      <script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    darkMode: 'class',
+    theme: {
+      extend: {
+        keyframes: {
+          fadeIn: { "0%": { opacity: "0" }, "100%": { opacity: "1" } },
+        },
+        animation: {
+          fadeIn: "fadeIn 1s ease-in-out",
+          fadeInSlow: "fadeIn 2s ease-in-out",
+        },
+      },
+    },
+  }
+</script>
+
+    <title>Muthukumar A</title>
   </head>
   <body>
-    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <noscript>I am available for freelance projects. If you have an idea or project in mind, feel free to contact me!</noscript>
     <div id="root"></div>
     <!--
       This HTML file is a template.
